@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!-- metadatos -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="./CSS/estilos.css">
+</head>
+    <!-- Fin de los metadatos -->
+    <!-- Pagina de contacto --> 
+<body>
+    <!-- Header de la pagina -->
+    <header>
+        <h1>II Congreso de agricultura Ecológica</h1>
+        <div class="imagenesHeader">
+            <div class="seccionRedes">
+                <p><strong>Síguenos</strong></p>
+                <div class="espaciado"></div>
+                <div class="contenedorRedes">
+                    <img src="./img/redes/facebook.png" alt="facebook"  height="25" width="25">
+                    <img src="./img/redes/X.png" alt="X" height="25" width="25">
+                    <img src="./img/redes/instagram.png" alt="instagram" height="25" width="25">
+                </div>
+            </div>
+            <p>+info</p>
+            <div class="seccionLogos">
+                <img src="./img/logos/LOGO_CABECERA.png" alt="Logo cabecera" height="80">
+            </div>
+            <div class="info">
+                <p>25 - 26 abril, 2025</p>
+                <p>Valencia</p>
+            </div>
+        </div>
+        
+        <div class="contenedorPlantas">
+            <img src="./img/plantas/planta1.svg" alt="planta1" height="125" class="img1">
+            <img src="./img/plantas/planta2.svg" alt="planta2" height="125" class="img2">
+        </div>
+
+    </header>
+    <!-- Fin del header -->
+    <!-- Menu de navegacion -->
+    <nav>
+        <ul>
+            <li><a href="./index.html#informacion">Información</a></li>
+            <li><a href="./agenda.html">Agenda</a></li>
+            <li><a href="./index.html#areaTematica">Áreas tematicas</a></li>
+            <li><a href="./index.html#comiteOrganizador">Comité Organizador</a></li>
+            <li><a href="./index.html#patrocinadores">Patrocinadores</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- Fin del menu de navegacion -->
+    <!-- Contenido principal de la pagina -->
+    <main>
+        <!-- seccion de formularios -->
+        
+        <section class="seccionFormularioMapa">
+            <h2 class="tituloMain">Contacto</h2>
+            <div class="contenedorFormularioMapa">
+                <div class="formularioContacto">
+                    <form action="#">
+                        <label for="nombre">Nombre:</label><br>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="fname"
+                            required
+                            minlength="3"
+                            title="Nombre"
+                            placeholder="Introduce tu nombre"
+                            ><br>
+                        <label for="correo">Correo Electrónico:</label><br>
+                        <input 
+                            type="email" 
+                            id="correo" 
+                            name="fcorreo"
+                            required
+                            title="Email"
+                            placeholder="ejemplo@correo.com"
+                        ><br>
+                        <label for="mensaje">Mensaje:</label><br>
+                        <textarea 
+                            name="mensaje" 
+                            id="mensaje"
+                            cols="60" 
+                            rows="5" 
+                            minlength="10"
+                            placeholder="Escibe tu mensaje aquí..."
+                            required
+                            ></textarea><br><br>
+                        <label for="asunto">Asunto</label><br>
+                        <select id="asunto" name="asunto" required>
+                            <option value="" disabled selected>Selecciona una opcion</option>
+                            <option value="opcion1">Información General</option>
+                            <option value="opcion2">Inscripciones</option>
+                            <option value="opcion3">Patrocinio</option>
+                        </select><br><br>
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+                <!-- seccion mapa de la politecnica -->
+                <article class="mapaGoogle">
+                    <h3 class="tituloUbicacionMapa">Ubicación</h3>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3133.2966444052457!2d-0.3410958!3d39.4807342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd60487c5d604077%3A0x150fdf31fdc5a6f6!2sUniversitat%20Polit%C3%A8cnica%20de%20Val%C3%A8ncia%20(UPV)!5e0!3m2!1ses!2ses!4v1680491216601!5m2!1ses!2ses" 
+                    >
+                  </iframe>
+                  <a href="https://www.google.es/maps/place/Universitat+Politècnica+de+València+(UPV)/@39.4814624,-0.3414448,16.5z/data=!4m6!3m5!1s0xd60487c5d604077:0x150fdf31fdc5a6f6!8m2!3d39.4807342!4d-0.3410958!16zL20vMDY2OGQw?entry=ttu&g_ep=EgoyMDI1MDQxNi4xIKXMDSoASAFQAw%3D%3D">Ver en el mapa</a>
+                </article>
+            </div>
+            
+        </section>
+        <!-- seccion testimonios -->
+        <section class="seccionTestimonios">
+            <div class="circuloDecoracion"></div>
+            <h2 class="tituloMain">Lo que dicen nuestros asistentes</h2>
+            <div class="contenedorCajasTestimonios">
+                <div class="cajaTestimonio1"> 
+                    <p>"El congreso fue una experiencia increíble. Aprendí mucho sobre agricultura ecológica y conocí a grandes profesionales del sector." </p>
+                    <address>- María López, Ingeniera Agrónoma</address>
+                </div>
+                <div class="cajaTestimonio2">
+                    <p>"Eventos como este son esenciales para el futuro de la sostenibilidad agrícola. ¡Volveré el próximo año!"</p>
+                    <address>- Javier Ruiz, Productor ecológico</address>
+                </div>
+                <div class="cajaTestimonio3">
+                    <p>"Aprender de expertos y compartir ideas en este congreso ha sido fundamental para mi carrera."</p>
+                    <address>- Alejandor Gómez, Investigador</address>
+                </div>
+            </div>
+        </section>
+
+        <!-- seccion de preguntas frecuentes -->
+        <section class="seccionFAQ">
+            <h2 class="tituloMain">Preguntas frecuentes</h2>
+            <div class="contenedorFAQ">
+                <details>
+                    <summary>¿Dónde se celebrará el congreso?</summary>
+                        <p>El congreso se llevará a cabo en la Universidad Politécnica de Cartagena, Murcia.</p>
+                </details>
+                <details>
+                    <summary>¿Cómo puedo inscribirme?</summary>
+                        <p>Puedes inscribirte a través del formulario en la sección de inscripción de nuestra web.</p>
+                </details>
+                <details>
+                    <summary>¿Habrá opcion de streaming?</summary>
+                        <p>Sí, algunas sesiones estarán disponibles en línea. Consulta el programa para más detalles.</p>
+                </details>
+            </div>
+                
+        </section>
+
+    </main>
+    <!-- Fin del contenido principal -->
+    <!-- Footer de la pagina -->
+    <footer>
+        <p>Valencia, España</p>
+        <p>Teléfono: +34 9632548745</p>
+        <p>Email <a href="mailto:info@agroeco.com">info@agroeco.com   </a></p>
+    </footer>
+    <!-- Fin del footer de la pagina -->
+</body>
+</html>

@@ -1,0 +1,969 @@
+/*Estilos que se aplicaran en toda la web*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+body{
+    overflow-x: hidden;
+}
+/*Estilos para el header*/
+header{
+    background-image: url(../img/plantas/cebada.jpeg);
+    padding:40px 150px ;
+    background-size: cover;
+    height: 400px;  
+
+}
+
+h1{
+    color: white;
+    position: absolute;
+    width: 600px;
+    bottom: 490px;
+    left: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagenesHeader{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.seccionRedes{
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start; 
+    margin: -5px;
+ 
+}
+.contenedorRedes{
+
+    display: grid;
+    grid-template-columns:25% 25% 25% 25% ;
+    grid-template-rows: 50% 50%;
+    width: 150px;
+}
+.espaciado{
+    margin: 10px;
+}
+.seccionLogos{
+    width: 20px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+.info{
+    background-color: white;
+    border-radius: 8px;
+    width: 300px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2E7D32 ;
+    padding: 10px;
+} 
+.contenedorPlantas {
+    display: flex;
+    justify-content: flex-end;
+    height: 130px;
+    width: 1150px;
+    left: 1px;
+    position: relative;
+    bottom: 55px;
+}
+.img1{
+    animation: animacion-crecer 2s forwards;
+    position: absolute;
+    bottom: 4px;
+    left: 1027px;
+}
+.img2{
+    animation: animacion-crecer 2s forwards;
+    position: absolute;
+    bottom: 4px;
+    left: 1087px;
+}
+/*Animacion de las plantas*/
+@keyframes animacion-crecer {
+    0% {
+        height: 0;
+    }
+    100% {
+        height: 125px; 
+    }
+}
+/*Fin de estilos del header*/
+/*Estilos del menu de navegacion*/
+nav{
+    background-color:#2E7D32 ;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+nav ul{
+    display:flex;
+    justify-content: space-evenly;
+    list-style: none;
+    color: white;
+    font-weight: bold;
+    width: 750px; 
+}
+nav ul a {
+    text-decoration: none; 
+    color: inherit;
+    padding: 5px 10px;
+    
+}
+nav li a:hover{
+    background-color: #1c531e; 
+    border-radius: 5px; 
+}
+/*Fin de estilos del menu de navegacion*/
+/*Estilos para la seccion main de toda la pagina*/
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F0F8EC;
+}
+/*Estilos para los dos tipos de titulos de la pagina web*/
+.tituloMain{
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 40px;
+    margin-top:20px;
+    text-decoration: underline; 
+    text-decoration-thickness: 3px; 
+    text-underline-offset: 10px; 
+    text-decoration-color: #FF9100; 
+}
+.tituloMain2{
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    text-align: center;
+    width: 100%;
+    text-decoration: underline; 
+    text-decoration-thickness: 3px; 
+    text-underline-offset: 10px; 
+    text-decoration-color: #FF9100; 
+}
+/*Estilos para la pagina Index*/
+/*Estilos para la seccion de informacion general*/
+.seccionInfoGeneral{
+    width: 100%;
+    height: 250px;
+}
+
+.contenedorImagenTexto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.contenedorInfoGeneral{
+    display: flex;
+    width: 900px;
+    justify-content: center;
+    align-items: center; 
+    font-size: 18px;
+}
+.imagenInfoGeneral{
+    width: 300px;
+}
+/*Estilos para la seccion de agenda de la pagina index*/
+.seccionAgenda{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 190px;
+}
+.parteAgenda{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    padding-bottom: 20px;
+}
+.botonDescarga{
+    background-color: #256D27;
+    border-radius: 5px;
+    width: 320px;
+    height: 35px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.botonDescarga:hover{
+    background-color: #1c531e;
+}
+/*Estilos para la seccion de areas tematicas*/
+.seccionAreaTematica{
+    background-color: #2E7D32;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contenedorAreaTematica{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 33.33% 33.33% 33.33%;
+    gap:7px;
+    width: 710px;
+    
+}
+.caja1, .caja2, .caja3, .caja4, .caja5{
+    background-color: #C8E6C9;
+    height: 30px;
+    width: 350px;
+    border-radius: 5px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+/*Estilos para la seccion del comite*/
+.seccionComite{
+    width: 100%;
+    height: 500px;   
+}   
+
+.contenedorImagenes{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.cajaPresidenta{
+    height: 65px;
+    width: 700px;
+    background-color:#E8F5E9 ;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.cajaPresidenta img{
+    width: 50px;
+    height: 50px;
+    border-radius:50px;
+    margin-left: 10px;
+
+}
+.contenedorImagenesGrid{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 25% 25% 25% 25%;
+    gap: 5px;
+}
+.cara1, .cara2, .cara3, .cara4, .cara5, .cara6, .cara7{
+    padding: 5px;
+    height: 60px;
+    width: 430px;
+    background-color:#E8F5E9 ;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.contenedorImagenesGrid div img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+
+/*Estilos para la seccion de patrocinadores del evento*/
+.seccionPatrocinadores{
+    height: 400px;
+    width: 100%;
+}
+.contenedorPatrocinadores1{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    padding-top: 20px;
+}
+.contenedorPatrocinadores2{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 33.33% 33.33% 33.33%;
+    gap:5px;
+    width: 2000px;
+}
+
+.patrocinador1, .patrocinador2, .patrocinador3, .patrocinador4, .patrocinador5, .patrocinador6{
+    width: 500px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.contenedorPatrocinadores1 img{
+    height: 75px;
+}
+.patrocinador5 img{
+    height: 40px;
+}
+.contenedorPatrocinadores1 a{
+    text-decoration: none; 
+    color: inherit;
+    color: #2E7D32;
+    font-weight: bold;
+}
+.barraV{
+    border-left: 2px solid black; 
+    height: 35px;
+    margin-left: 30px;
+    margin-right: 12px;
+}
+/*Estilos para la seccion final de la pagina index*/
+.seccionFinal{
+    background-image: url(../img/plantas/cebada.jpeg); 
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: static;
+}
+.recorte{
+    width: 100%;
+    background-color:#F0F8EC;
+    height: 100px;
+    position: relative;
+    bottom: 150px;
+}
+.seccionFinal h4{
+    color: white;
+}
+/*Fin de los estilos para la pagina index*/
+/*Estilos para la pagina Agenda*/
+/*Estilos para el titulo principal de la pagina*/
+.tituloAgenda{
+    padding: 20px;
+    text-align: center;
+    color: #2E7D32;
+}
+/*Estilos para la seccion de expertos*/
+.tituloSeccionAgenda{
+    text-align: center;
+    color: #256D27;
+    padding-bottom: 20px;
+
+}
+.contenedorPonentes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedorImagenesPonentes{
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 20px;
+    margin-bottom:10px;
+}
+.contenedorPonentes img{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+    
+}
+.iconoEnlace{
+    height: 140px;
+    width: 140px;
+    margin: 20px;
+    margin-bottom:10px;
+    border-radius: 50%;
+    background-color: #c1c1c1;
+    
+}
+.ponente1, .ponente2, .ponente3, .ponente4, .enlaceAgenda{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contenedorPonentes a{
+    font-size: 14px;
+    cursor: pointer;
+}
+.ponente1:not(:target), .ponente2:not(:target), .ponente3:not(:target), .ponente4:not(:target){ /*para cuando no este activada*/
+    transform: scale(0.75);
+}
+.ponente1:target, .ponente2:target, .ponente3:target, .ponente4:target{ /*para cuando no este activada*/
+    transform: scale(1);
+}
+hr{ /*Estilos para la barra horizontal que separa las secciones*/
+    margin: 50px 0;
+    background-color: grey;
+    height: 2px;
+    width: 750px;
+}
+/*Estilos para la seccion de tabla*/
+table{
+    border-collapse: collapse;
+    width: 750px;
+    margin-bottom: 40px;
+    
+}
+thead{
+    text-align: left;
+    background-color: #ceeac1;
+    color: #1c531e;
+}
+td, th{
+    border: 1px solid black;
+    padding: 8px;
+}
+.horario{
+    width: 25%;
+}
+.actividad{
+    width: 75%;
+}
+/*Fin de los estilos para la pagina agenda*/
+/*Estilos para la pagina contacto*/
+/*Estilos para la seccion de formulario y mapa*/
+.contenedorFormularioMapa{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows:50% 50% ;
+    width: 1030px;
+    height: 550px;
+    gap:10px;
+    margin-top:50px;
+}
+/*Estilos para el formulario*/
+.formularioContacto{
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #E8F5E9 ;
+    
+}
+label{
+    color: #2E7D32;
+    text-align: center;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+input{
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white !important;
+}
+textarea{
+    border-radius: 5px;
+    padding: 10px;
+    border: 2px solid;
+    background-color: white !important;
+    width: 450px;
+    resize: vertical;
+}
+select{
+    border-radius: 5px;
+    width: 450px;
+    height: 40px;
+    font-weight: bold;
+    border: 2px solid;
+    background-color: white !important;
+    padding: 10px;
+}
+button{
+    border-radius: 5px;
+    width: 450px;
+    height: 40px;
+    font-weight: bold;
+    background-color: #2E7D32;
+    border: 0;
+    color: #E8F5E9;
+    transition: background-color 0.3s ease;
+    cursor:pointer;
+}
+button:hover{
+    background-color: #256D27;
+}
+input:invalid, textarea:invalid, select:invalid{
+    border-color: red;
+}
+input:valid, textarea:valid, select:valid{
+    border-color: green;
+}
+/*Estilos para el mapa de la politecnica*/
+.mapaGoogle{
+    background-color: #E8F5E9;
+    padding: 5px ;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.tituloUbicacionMapa{
+    text-align: center;
+}
+iframe{
+    width: 430px;
+    height: 400px;
+    margin: 20px;
+    border:0;
+}
+/*Estilos para la seccion de testimonios del evento*/
+.seccionTestimonios{
+    width: 1100px;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+}
+.circuloDecoracion{
+    background-color: #2E7D32;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top:-50px;
+    left: -50px;
+}
+.contenedorCajasTestimonios{
+    display: flex;
+    padding: 30px;
+}
+.cajaTestimonio1, .cajaTestimonio2, .cajaTestimonio3{
+    background-color:white;
+    border-radius: 5px;
+    height: 150px;
+    width: 300px;
+    margin: 5px auto;
+    position: relative;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+.cajaTestimonio1:hover, .cajaTestimonio2:hover, .cajaTestimonio3:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); 
+}
+address{
+    font-weight: bold;
+}
+/*Estilos para la seccion de preguntas frecuentes*/
+.seccionFAQ{
+    height: 300px;
+}
+.contenedorFAQ{
+    margin-top: 30px;
+}
+details{
+    background-color: #E8F5E9;
+    margin: 5px;
+    padding: 10px;
+    width: 800px;
+    text-align: center;
+}
+summary{
+    font-weight: bold;
+    color: #256D27;
+}
+summary p{
+    font-size: 16px;
+}
+
+/*Fin de estilos para la pagina agenda*/
+/*Estilos del footer*/
+footer{
+    background-color:#2E7D32 ;
+    height: 80px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+footer a{
+    text-decoration: underline;
+    color: inherit;
+}
+/*Fin de estilos del footer*/
+/*Estilos para pantallas pequeñas con resolucion menor a 1024px*/
+@media (max-width: 1024px) {
+    /*Estilos para la seccion comite*/
+    .seccionComite{
+        width: 100%;
+        height: 700px;   
+    } 
+    .cajaPresidenta{
+        height: 65px;
+        width: 600px;
+        background-color:#E8F5E9 ;  
+        border-radius: 5px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    .contenedorImagenesGrid{
+        margin: 20px;
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: repeat(7, 14.285%);
+        gap: 5px;
+    }
+    /*Estilos para la seccion de patrocinadores*/
+    .contenedorPatrocinadores2 {
+      display: flex; 
+      flex-wrap: wrap; 
+      justify-content: center;
+      gap: 10px; 
+      width: 100%; 
+    }
+  
+    .patrocinador1, .patrocinador2, .patrocinador3, .patrocinador4, .patrocinador5, .patrocinador6 {
+      width: 50%; 
+      justify-content: center; 
+    
+    }
+    .patrocinador6 img{
+        position: relative;
+        right: 50px;
+        margin-right: -55px;
+    }
+    .seccionPatrocinadores{
+        height: 650px;
+        width: 100%;
+    }
+}
+/*Fin de estilos para pantallas pequeñas con resolucion menor a 1024px*/
+/*Estilos para pantallas pequeñas con resolucion menor a 768px*/
+@media(max-width: 768px){
+    /*Estilos para el header*/
+
+    h1{
+        position: relative;
+        bottom: -120px;
+        left: -50px;
+    }
+    .imagenesHeader p{
+        display: none;
+    }
+    .info p{
+        display: flex;
+    }
+    .seccionRedes{
+        position: relative;
+        right: 130px;
+        bottom: 50px;
+    }
+    .seccionLogos{
+        position: relative;
+        bottom: 110px;
+        left: 350px;
+        animation: animacion_girar 3s ease;
+    }
+    /*Animacion de la seccion de logos para que gire suavemente al encogerse la pantalla*/
+    @keyframes animacion_girar {
+        0%{
+            transform: rotate(0deg);
+        }
+        100%{
+            transform: rotate(360deg);
+        }
+    }
+    .contenedorPlantas {
+        
+        left: -600px;
+        position: relative;
+        top: -55px;
+        
+    }
+     .img1{
+        height: 50%;   
+        position: absolute;
+        bottom: 23px;
+        left: 1027px;
+    
+    }
+    .img2{
+        height: 50%;
+        position: absolute;
+        bottom: 23px;
+        left: 1087px;
+        
+    } 
+ 
+    /*Fin de estilos para el header*/
+    /*Estilos para el menu de navegacion*/
+    nav{
+        height: 150px;
+        
+    }
+        
+    ul{
+        flex-direction: column;
+        align-items: center;
+        width: 750px;
+        height: 140px;
+        
+    }
+    /*Fin de estilos para el menu de navegacion*/
+    /*Estilos para la seccion main de toda la pagina*/
+  
+    .tituloMain{
+        display: flex;
+        justify-content: center;
+        height: 40px;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        padding: 40px;
+        margin-top:0px;
+        text-decoration: underline; 
+        text-decoration-thickness: 3px; 
+        text-underline-offset: 10px; 
+        text-decoration-color: #FF9100; 
+    }
+    .tituloMain2{
+        display: flex;
+        justify-content: center;
+        height: 50px;
+        text-align: center;
+        width: 100%;
+        text-decoration: underline; 
+        text-decoration-thickness: 3px; 
+        text-underline-offset: 10px; 
+        text-decoration-color: #FF9100; 
+    }
+  
+    /*Estilos para la pagina Index*/
+    /*Estilos para la seccion de informacion general*/
+    .seccionInfoGeneral{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;   
+        height: 400px;
+    }
+    .contenedorInfoGeneral{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 230px;
+        justify-content: center;
+        align-items: center; 
+        font-size: 18px;
+       
+    }
+    .contenedorInfoGeneral p{
+        width: 550px;
+        text-align: center;
+    }
+    .imagenInfoGeneral{
+        padding: 50px;
+        margin-top: 85px;
+    }
+    /*titulo para la agenda de la pagina index*/
+    .tituloMainAgenda{
+        margin-top: 100px;
+    }
+    /*Estilos para la seccion de areas tematica del evento*/
+    .seccionAreaTematica{
+        width: 100%;
+        height: 350px;
+        
+    }
+    .contenedorAreaTematica{
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: repeat(5, 20%);
+        gap:15px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;      
+    }
+    .caja1, .caja2, .caja3, .caja4, .caja5{
+        height: 40px;
+        width: 100%;
+       
+    }
+    /*Estilos para la seccion de patrocinadores*/
+    .seccionPatrocinadores{
+        height: 950px;
+        width: 100%;
+
+    }    
+    .patrocinador1, .patrocinador2, .patrocinador3, .patrocinador4, .patrocinador5, .patrocinador6{
+        flex-direction: column ;
+    }
+    .barraV{
+        margin-left: 0px;
+        margin-right: 0px;
+        margin-bottom: 5px;
+    }
+    /*Estilos para la seccion final de la pagina index*/
+    .seccionFinal{
+        background-image: none;
+        height: 100px;
+        display: flex;
+        align-items: center;  
+    }
+    .recorte{
+        display: none;
+    }
+    .seccionFinal h2{
+        color: #2E7D32;
+    }
+    .seccionFinal h4{
+        color: rgb(0, 0, 0);
+       
+    }
+    .seccionFinal img{
+        display: none;
+    }
+    /*Fin de los estilos para la pagina index*/
+    /*Estilos para la pagina Agenda*/
+    /*Estilos para la seccion de expertos*/
+    .contenedorPonentes{
+        display: flex;
+        flex-direction: column;
+        width: 550px;
+    }
+    .ponente1, .ponente2, .ponente3, .ponente4, .enlaceAgenda{
+        display: flex;
+        flex-direction: unset;
+        align-items: center;
+        justify-content: space-between;
+        border: 2px solid #cdd5ca;
+        border-radius: 15px;
+        width: 100%;
+        padding: 0 60px;
+    }
+    .contenedorPonentes a{
+        font-size:10.5px;
+    }
+    .enlaceAgenda a{
+       font-size: 15px;  
+    }
+    /*Estilos para la barra horizontal que separa las secciones*/
+    hr{
+        width: 600px;
+    }
+    /*Estilos para la seccion de las tablas con los horarios*/
+    table{
+        width: 650px;
+    }
+    thead{
+        display: none;
+    }
+    tr{
+        border:1px solid #cdd5ca ;
+    }
+    td{
+        border: none;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+    .h::before{
+        content: "Hora: ";
+    }
+    
+    .a::before{
+        content:"Actividad: " ;
+    }
+     
+    .h{ 
+        display: block;
+    }   
+    .a{ 
+        display: block;
+    } 
+    tr:nth-child(even){
+        background-color: #a8c49c;
+    }
+    /*Fin de los estilos para la pagina agenda*/
+    /*Estilos para la pagina contacto*/
+    /*Estilos para la seccion de formulario y mapa*/
+    
+    .contenedorFormularioMapa{
+        grid-template-columns: 100%;
+        grid-template-rows:50% 50% ;
+        width: 100%;
+        height: 1050px;
+        display: flex;
+        flex-direction: column;
+        
+        align-items: center;
+    }
+
+    /*Estilos para la seccion de testimonios*/
+    .seccionTestimonios{
+        display: none; /*para que no aparezca en esta resolucion*/
+    }
+    /*Estilos para la seccion de preguntas frecuentes*/
+    .seccionFAQ{
+        display: none; /*para que no aparezca en esta resolucion*/
+    }
+    /*Fin de los estilos de la pagina contactos*/
+    footer{
+        background-color:#2E7D32 ;
+        height: 80px;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0;
+        position: relative;
+        bottom: 0;
+    }
+    footer a{
+        text-decoration: underline;
+        color: inherit;
+      
+     
+          
+        
+    }
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+   <!-- Metadatos -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <link rel="stylesheet" href="./CSS/estilos.css">
+</head>
+<!-- Fin de los metadatos -->
+<!-- Pagina de agenda -->
+<body>
+    <!-- Header de la pagina -->
+    <header>
+        <h1>II Congreso de agricultura Ecológica</h1>
+        <div class="imagenesHeader">
+            <div class="seccionRedes">
+                <p><strong>Síguenos</strong></p>
+                <div class="espaciado"></div>
+                <div class="contenedorRedes">
+                    <img src="./img/redes/facebook.png" alt="facebook"  height="25" width="25">
+                    <img src="./img/redes/X.png" alt="X" height="25" width="25">
+                    <img src="./img/redes/instagram.png" alt="instagram" height="25" width="25">
+                </div>
+            </div>
+            <p>+info</p>
+            <div class="seccionLogos">
+                <img src="./img/logos/LOGO_CABECERA.png" alt="Logo cabecera" height="80">
+            </div>
+            <div class="info">
+                <p>25 - 26 abril, 2025</p>
+                <p>Valencia</p>
+            </div>
+        </div>
+        
+        <div class="contenedorPlantas">
+            <img src="./img/plantas/planta1.svg" alt="planta1" height="125" class="img1">
+            <img src="./img/plantas/planta2.svg" alt="planta2" height="125" class="img2">
+        </div>
+
+    </header>
+    <!-- Fin del header -->
+    <!-- Menu de navegacion -->
+    <nav>
+        <ul>
+            <li><a href="./index.html#informacion">Información</a></li>
+            <li><a href="./agenda.html">Agenda</a></li>
+            <li><a href="./index.html#areaTematica">Áreas tematicas</a></li>
+            <li><a href="./index.html#comiteOrganizador">Comité Organizador</a></li>
+            <li><a href="./index.html#patrocinadores">Patrocinadores</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- Fin del menu de navegacion -->
+    <!-- Contenido principal de la pagina -->
+    <main>
+        <!-- seccion de expertos -->
+        <h2 class="tituloAgenda">Agenda II Congreso de Agricultura Ecológica</h2>
+        <section>
+            <h3 class="tituloSeccionAgenda">Ponentes (pulsa sobre uno para ver sus ponencias)</h3>
+            <div class="contenedorPonentes">
+                <div class="ponente1" id="data-ponente1"> 
+                    <div class="contenedorImagenesPonentes">
+                        <img src="./img/expertos/ponente1.jpeg" alt="Experto1">
+                    </div>
+                    <a href="#data-ponente1" data-ponente="experto1">Dra. Ana Lucía Ramírez</a>
+                </div>
+                <div class="ponente2" id="data-ponente2">
+                    <div class="contenedorImagenesPonentes">
+                        <img src="./img/expertos/ponente5.jpeg" alt="Experto2">
+                    </div>
+                    <a href="#data-ponente2" data-ponente="experto2">Ing. María Salgado</a>
+                </div>
+                <div class="ponente3" id="data-ponente3">
+                    <div class="contenedorImagenesPonentes">
+                        <img src="./img/expertos/ponente3.jpeg" alt="Experto3">
+                    </div>
+                    <a href="#data-ponente3" data-ponente="experto3">Dra. Lucía Reyes</a>
+                </div>
+                <div class="ponente4" id="data-ponente4">
+                    <div class="contenedorImagenesPonentes">
+                        <img src="./img/expertos/ponente4.jpeg" alt="Experto4">
+                    </div>
+                    <a href="#data-ponente4" data-ponente="experto4">Lic. Julia Mendoza</a>
+                </div>
+                <div class="enlaceAgenda" >
+                    <div class="iconoEnlace"></div>
+                    <!-- <a href="#tablasAgenda">Ver toda la agenda</a> -->
+                    <a href="./img/programa.pdf" target="_blank">Ver toda la agenda</a>
+                </div>
+            </div>
+        </section>
+        <!-- linea horizontal -->
+        <hr>
+        <!-- seccion de tablas con el horario -->
+        <div class="tablasAgenda">
+            <!-- tabla 1 -->
+            <article class="tabla1" id="tablaDia1">
+                <h3 class="tituloSeccionAgenda">Día 1 - Jueves 15 de mayo</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="horario">Hora</th>
+                            <th class="actividad">Actividad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="h">08:00 - 09:00</td>
+                            <td class="a">Registro y bienvenida</td>
+                        </tr>
+                        <tr>
+                            <td class="h">09:00 - 09:30</td>
+                            <td class="a">Inauguración oficial</td>
+                        </tr>
+                        <tr id="data-ponente1">
+                            <td class="h">09:30 - 10:15</td>
+                            <td class="a">Conferencia: "El futuro de la agricultura sostenible en America Latina"</td>
+                        </tr>
+                        <tr id="data-ponente2">
+                            <td class="h">10:15 - 11:00</td>
+                            <td class="a">Conferencia técnica: "Transformación digital del agro"</td>
+                        </tr>
+                        <tr>
+                            <td class="h">11:00 - 11:30</td>
+                            <td class="a">Coffee Break</td>
+                        </tr>
+                        <tr id="data-ponente3">
+                            <td class="h">11:30 - 13:00</td>
+                            <td class="a">Panel: "Cambio climático y seguridad alimentaria"</td>
+                        </tr>
+                        <tr>
+                            <td class="h">13:00 - 14:30</td>
+                            <td class="a">Almuerzo libre</td>
+                        </tr>
+                        <tr>
+                            <td class="h">14:30 - 16:00</td>
+                            <td class="a">Mesas temáticas paralelas</td>
+                        </tr>
+                        <tr>
+                            <td class="h">16:00 - 16:30</td>
+                            <td class="a">Coffee Break y networking</td>
+                        </tr>
+                        <tr id="data-ponente2">
+                            <td class="h">16:30 - 17:30</td>
+                            <td class="a">Casos de éxito: Cooperativa VerdeAndina, Proyecto "Campo Inteligente"</td>
+                        </tr>
+                        <tr>
+                            <td class="h">17:30 - 18:00</td>
+                            <td class="a">Resumen del día y cierre</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+            <!-- tabla 2 -->
+            <article class="tabla2" id="tablaDia2">
+                <h3 class="tituloSeccionAgenda">Día 2 - Viernes 16 de mayo</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="horario">Hora</th>
+                            <th class="actividad">Actividad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="h">08:30 - 09:00</td>
+                            <td class="a">Café de bienvenida</td>
+                        </tr>
+                        <tr id="data-ponente4">
+                            <td class="h">09:00 - 10:00</td>
+                            <td class="a">Conferencia: "Tendencias en biotecnología agricola"</td>
+                        </tr>
+                        <tr>
+                            <td class="h">10:00 - 11:30</td>
+                            <td class="a">Talleres prácticos: drones, comercialización, compostaje, trazabilidad</td>
+                        </tr>
+                        <tr>
+                            <td class="h">11:30 - 12:00</td>
+                            <td class="a">Pausa café</td>
+                        </tr>
+                        <tr>
+                            <td class="h">12:00 - 13:00</td>
+                            <td class="a">Ronda de startups agrícolas</td>
+                        </tr>
+                        <tr>
+                            <td class="h">13:00 - 14:30</td>
+                            <td class="a">Almuerzo libre</td>
+                        </tr>
+                        <tr>
+                            <td class="h">14:30 - 16:00</td>
+                            <td class="a">Visitas técnicas(opcional)</td>
+                        </tr>
+                        <tr>
+                            <td class="h">16:00 - 17:00</td>
+                            <td class="a">Clausula y entrega de reconocimientos</td>
+                        </tr>
+                        <tr>
+                            <td class="h">17:00 - 18:00</td>
+                            <td class="a">Cóctel de despedida y networking</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </div>
+    </main>
+    <!-- fin del contenido principal -->
+    <!-- Footer de la pagina -->
+    <footer>
+        <p>Valencia, España</p>
+        <p>Teléfono: +34 9632548745</p>
+        <p>Email <a href="mailto:info@agroeco.com">info@agroeco.com   </a></p>
+    </footer>
+    <!-- fin del footer de la pagina -->
+</body>
+</html>
